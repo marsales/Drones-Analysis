@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados derivados pesados (regeneráveis a partir do dataset bruto)
+results/cache/
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.h5
+*.hdf5
+
+# Material de trabalho local (não versionado)
+docs/
+report/
+src/relatorio.py
+
+# Editores / SO / ferramentas locais
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db

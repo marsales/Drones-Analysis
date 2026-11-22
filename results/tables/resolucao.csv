@@ -1,0 +1,4 @@
+registro,inicio_s,duracao_T_s,N,fs_Hz,df_Hz,largura_lobulo_hann_Hz,zero_padding,n_picos_150_270Hz,picos_Hz
+F0_SV0_SP2_C1_R1,8.0,0.1,1000,10000,10.0,40.0,não,1,200.00
+F0_SV0_SP2_C1_R1,8.0,1.0,10000,10000,1.0,4.0,não,5,159.00;177.00;197.00;219.00;237.00
+F0_SV0_SP2_C1_R1,8.0,0.1,1000,10000,1.0,40.0,sim (até 10000),1,197.00

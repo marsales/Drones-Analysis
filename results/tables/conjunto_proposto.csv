@@ -1,0 +1,7 @@
+caracteristica,familia,defeituosos_acima_saudaveis,defeituosos_abaixo_saudaveis,estabilidade_entre_dentro,corr_bateria_registros,no_conjunto_proposto,max_abs_rho_com_outras_do_conjunto
+rms,amplitude,0,5,5.872640604877287,-0.25768655932122586,True,0.8443569372993033
+fator_crista,impulsividade,8,0,0.08500407769653069,-0.08523571408284167,True,0.1772597473305259
+pico_autocorr,regularidade,3,5,3.7213231264783704,-0.30851313974219124,True,0.8443569372993033
+p_B1,distribuição espectral,1,4,1.5500236250083481,0.44682005934916863,True,0.47886176513072365
+p_B3,distribuição espectral,0,0,2.936017376998871,0.5169696663691151,True,0.43166835187057634
+p_B4,distribuição espectral,5,0,4.5144048992732575,0.1675484477380663,True,0.7933732597028856
