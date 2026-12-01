@@ -1,0 +1,13 @@
+conjunto_dados,SP,classe,registros,janelas
+teste_externo,1,defeituoso,9,90
+teste_externo,1,saudável,3,30
+teste_externo,2,defeituoso,9,90
+teste_externo,2,saudável,3,30
+teste_externo,3,defeituoso,9,90
+teste_externo,3,saudável,3,30
+validacao_cruzada,1,defeituoso,9,270
+validacao_cruzada,1,saudável,3,90
+validacao_cruzada,2,defeituoso,9,270
+validacao_cruzada,2,saudável,3,90
+validacao_cruzada,3,defeituoso,9,270
+validacao_cruzada,3,saudável,3,90

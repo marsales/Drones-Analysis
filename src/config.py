@@ -95,6 +95,41 @@ CONJUNTO_CLASSIFICACAO = {
     "p_B1": "distribuição espectral", "p_B3": "distribuição espectral", "p_B4": "distribuição espectral",
 }
 
+# ---------------------------------------------------------------------------
+# 2ª entrega — classificação binária saudável × defeituoso (somente piezo, AccData)
+# ---------------------------------------------------------------------------
+# Grupo C1 nas três velocidades: validação cruzada dos modelos A/B/C (9 saudáveis + 27 defeituosos).
+# Grupo C3 nas três velocidades: teste externo (modelo treinado em todo C1). C2 fica de fora: seus
+# saudáveis são cópias bit a bit dos de C1 (results/tables/duplicatas.csv).
+GRUPO_CLASSIFICACAO = 1
+GRUPO_TESTE_EXTERNO = 3
+VELOCIDADES_CLASSIFICACAO = (1, 2, 3)
+# Recorte do AccData por grupo [s]: C3 tem só 20 s no R1 e nos defeituosos -> 0–20 s em todo C3
+# (mesma regra de src/replicacao.py). Janelas, bandas e espectro: os mesmos parâmetros da 1ª entrega.
+RECORTE_ACC_GRUPO = {1: (0.0, 60.0), 3: (0.0, 20.0)}
+
+
+def ids_classificacao(C: int) -> list[str]:
+    """Registros de um grupo nas três velocidades: saudáveis R1–R3 + defeituosos F1–F3 × SV1–SV3."""
+    ids = []
+    for sp in VELOCIDADES_CLASSIFICACAO:
+        ids += [f"F0_SV0_SP{sp}_C{C}_R{r}" for r in (1, 2, 3)]
+        ids += [f"F{f}_SV{sv}_SP{sp}_C{C}" for f in (1, 2, 3) for sv in (1, 2, 3)]
+    return ids
+
+
+# Conjuntos de características (uma por família; ver relatório da 1ª entrega, Tabela II).
+FEATURES_TEMPO = ["rms", "fator_crista", "pico_autocorr"]
+FEATURES_FREQ = ["p_B1", "p_B3", "p_B4"]
+CONJUNTOS_FEATURES = {"A": FEATURES_TEMPO, "B": FEATURES_FREQ, "C": FEATURES_TEMPO + FEATURES_FREQ}
+NOMES_CONJUNTOS = {"A": "A — tempo", "B": "B — frequência", "C": "C — tempo + frequência"}
+
+CLASSE_POSITIVA = "defeituoso"   # rótulo 1 nas métricas (precisão, recall, F1)
+N_FOLDS = 3                      # validação cruzada agrupada por registro, folds fixos (ver classificacao.py)
+RANDOM_STATE = 42
+# SVM com kernel RBF, hiperparâmetros padrão do scikit-learn, sem busca (evita ajustar no teste).
+SVM_PARAMS = {"kernel": "rbf", "C": 1.0, "gamma": "scale", "class_weight": "balanced"}
+
 # Característica opcional "pico da autocorrelação": faixa de atrasos [s].
 # 3–50 ms cobre periodicidades de 20 a 333 Hz (inclui f1 em SP1–SP3); mesma faixa do trabalho de referência
 # github.com/mehmetcanodabas/ml-based-drone-propeller-fault-detection.

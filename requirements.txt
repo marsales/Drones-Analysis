@@ -1,9 +1,10 @@
-# Dependências do projeto CIN0020 — 1ª entrega
+# Dependências do projeto CIN0020 — 1ª e 2ª entregas
 # Os arquivos .mat do DronePropB são MAT v5 -> lidos com scipy.io.loadmat (h5py não é necessário).
 numpy>=2.0
 scipy>=1.13
 pandas>=2.2
 matplotlib>=3.8
+scikit-learn>=1.5
 jupyter>=1.0
 nbconvert>=7.0
 ipykernel>=6.0
