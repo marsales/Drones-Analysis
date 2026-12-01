@@ -1,0 +1,49 @@
+avaliacao,subgrupo,modelo,fracao_acerto
+cv,SP1 — defeituoso,A,0.9925925925925926
+cv,SP1 — defeituoso,B,0.9259259259259259
+cv,SP1 — defeituoso,C,1.0
+cv,SP1 — saudável,A,1.0
+cv,SP1 — saudável,B,0.8888888888888888
+cv,SP1 — saudável,C,0.8
+cv,SP2 — defeituoso,A,0.5888888888888889
+cv,SP2 — defeituoso,B,0.8296296296296296
+cv,SP2 — defeituoso,C,0.8814814814814815
+cv,SP2 — saudável,A,0.7
+cv,SP2 — saudável,B,0.43333333333333335
+cv,SP2 — saudável,C,0.6
+cv,SP3 — defeituoso,A,0.6259259259259259
+cv,SP3 — defeituoso,B,0.1962962962962963
+cv,SP3 — defeituoso,C,0.6518518518518519
+cv,SP3 — saudável,A,0.4666666666666667
+cv,SP3 — saudável,B,0.6
+cv,SP3 — saudável,C,0.28888888888888886
+externo,SP1 — defeituoso,A,0.8333333333333334
+externo,SP1 — defeituoso,B,0.9555555555555556
+externo,SP1 — defeituoso,C,0.9333333333333333
+externo,SP1 — saudável,A,0.3
+externo,SP1 — saudável,B,0.0
+externo,SP1 — saudável,C,0.0
+externo,SP2 — defeituoso,A,0.4777777777777778
+externo,SP2 — defeituoso,B,0.2
+externo,SP2 — defeituoso,C,0.34444444444444444
+externo,SP2 — saudável,A,0.8666666666666667
+externo,SP2 — saudável,B,0.4
+externo,SP2 — saudável,C,0.26666666666666666
+externo,SP3 — defeituoso,A,0.06666666666666667
+externo,SP3 — defeituoso,B,0.0
+externo,SP3 — defeituoso,C,0.05555555555555555
+externo,SP3 — saudável,A,0.9
+externo,SP3 — saudável,B,0.6666666666666666
+externo,SP3 — saudável,C,0.6666666666666666
+cv,saudável R1 (mesma sessão dos defeituosos),A,0.45555555555555555
+cv,saudável R1 (mesma sessão dos defeituosos),B,0.25555555555555554
+cv,saudável R1 (mesma sessão dos defeituosos),C,0.15555555555555556
+cv,"saudável R2, R3 (outra sessão)",A,0.8555555555555555
+cv,"saudável R2, R3 (outra sessão)",B,0.8333333333333334
+cv,"saudável R2, R3 (outra sessão)",C,0.7666666666666667
+externo,saudável R1 (mesma sessão dos defeituosos),A,0.6333333333333333
+externo,saudável R1 (mesma sessão dos defeituosos),B,0.4
+externo,saudável R1 (mesma sessão dos defeituosos),C,0.3333333333333333
+externo,"saudável R2, R3 (outra sessão)",A,0.7166666666666667
+externo,"saudável R2, R3 (outra sessão)",B,0.3333333333333333
+externo,"saudável R2, R3 (outra sessão)",C,0.3
